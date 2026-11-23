@@ -33,14 +33,14 @@ const BLOCKS: ContentBlock[] = [
   {
     id: "about",
     label: "About",
-    ghost: "OE",
-    badge: "Open Engineering",
+    ghost: "Open Engineering",
+    size: "md",
     text: "We are a company driven by innovation, building products that solve real-world problems.",
   },
   {
     id: "vision",
     label: "Vision",
-    ghost: ">",
+    ghost: "VISION",
     size: "lg",
     showLine: true,
     text: "Our vision is to make technology accessible to all.",
@@ -58,9 +58,9 @@ const CONTACT_LINKS: {
   label: string;
   variant: "primary" | "secondary";
 }[] = [
-  { href: "/about", label: "About Us", variant: "primary" },
-  { href: "/contact", label: "Contact Us", variant: "secondary" },
-];
+    { href: "/about", label: "About Us", variant: "primary" },
+    { href: "/contact", label: "Contact Us", variant: "secondary" },
+  ];
 
 const BUTTON_STYLES = {
   primary:
@@ -231,16 +231,7 @@ function ContentSection({ block }: { block: ContentBlock }) {
         text={text}
         className={`${textSize} text-center font-light leading-[1.15] tracking-tight text-foreground`}
       />
-      {showLine && (
-        <motion.div
-          initial={{ scaleX: 0 }}
-          whileInView={{ scaleX: 1 }}
-          viewport={{ once: true, margin: "-20%" }}
-          transition={{ duration: 0.8, ease: EASE }}
-          style={{ originX: 0.5 }}
-          className="mx-auto mt-12 h-px w-24 bg-foreground"
-        />
-      )}
+      
     </Section>
   );
 }
