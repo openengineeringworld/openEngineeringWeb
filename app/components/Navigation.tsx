@@ -9,7 +9,7 @@ import { ArrowUpRight, Bell, Menu, X } from "lucide-react";
 const navLinks = [
   { name: "Home", href: "/" },
   { name: "About", href: "/about" },
-  { name: "Products", href: "/products" },
+  { name: "Internships", href: "/internships" },
   { name: "Contact", href: "/contact" },
 ];
 
@@ -22,9 +22,6 @@ export default function Navigation() {
     if (!pathname) return false;
     if (href === "/") {
       return pathname === "/";
-    }
-    if (href === "/products") {
-      return pathname === "/products" || pathname.startsWith("/products/") || pathname.startsWith("/secretary");
     }
     return pathname === href || pathname.startsWith(`${href}/`);
   };
