@@ -8,7 +8,7 @@ export default function Home() {
     <main className="pb-50 md:pb-32 lg:pb-40">
       <Hero />
       <Section1 />
-      <Section2 />
+      
     </main>
   );
 }

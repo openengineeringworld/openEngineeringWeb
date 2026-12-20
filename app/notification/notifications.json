@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Welcome to Open Engineering",
+    "message": "We are a company driven by innovation, building products that solve real-world problems.",
+    "date": "2026-12-20",
+    "images": ["https://www.openeng.in/OE.png"],
+    "links": [
+      {
+        "label": "Visit Open Engineering",
+        "url": "https://www.openeng.in"
+      }
+    ]
+  }
+]

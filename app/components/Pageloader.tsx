@@ -5,9 +5,9 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { MessageLoading } from "./MessageLoading";
 
 /** The loader never disappears faster than this, so it doesn't flash. */
-const MIN_DISPLAY_MS = 800;
+const MIN_DISPLAY_MS = 1500;
 /** Safety net: reveal the site even if something never finishes loading. */
-const MAX_WAIT_MS = 8000;
+const MAX_WAIT_MS = 5000;
 
 export default function PageLoader() {
   const [visible, setVisible] = useState(true);

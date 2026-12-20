@@ -17,7 +17,10 @@ type Member = {
 // Replace these placeholders with the real Open Engineering team.
 const team: Member[] = [
   { name: "Rubul Hoque Choudhory", role: "Founder" },
-  { name: "Prachurjya Kakati", role: "Engineering" },
+  { name: "Kaustav Borgohain", role: "Co-founder"},
+  { name: "Debasish Kashyap", role: "Co-founder"},
+  { name: "Prachurjya Kakati", role: "Developer"},
+  { name: "Mufasil Alam", role: "Developer"}
 ];
 
 function initials(name: string) {
