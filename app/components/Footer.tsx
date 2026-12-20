@@ -11,7 +11,7 @@ import {
 const exploreLinks = [
   { name: "Home", href: "/" },
   { name: "About", href: "/about" },
-  { name: "Products", href: "/products" },
+  { name: "Internships", href: "/internships" },
   { name: "Contact", href: "/contact" },
 ];
 
